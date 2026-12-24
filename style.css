@@ -51,3 +51,6 @@
   h2 + p, h2 + ul { margin-top: 0; }
   header .tag a { color: var(--muted); text-decoration: none; }
   header .tag a:hover { text-decoration: underline; }
+
+  /* now page */
+  p.date { color: var(--muted); font-size: 0.9rem; }
